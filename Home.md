@@ -17,7 +17,7 @@ Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Consol
 The items are fully integrated into the console and will appear in the auto-complete when pressing tab.
 
 ## Using Clothing Items
-Once obtained, clothing items need to be worn like the regualar items.
+Once obtained, clothing items need to be worn like the regular items.
 
 The Ski Goggles are special in that they change your vision (everything appears darker) while wearing them.
 
