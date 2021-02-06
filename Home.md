@@ -14,6 +14,12 @@ If you already searched all places in your Sandbox game, new clothing items may 
 
 Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console) clothing items can be manually added to your inventory with the command `add [clothing item name]`.
 
+`add beaniecap`
+
+`add skigoggles`
+
+`add skimask`
+
 The items are fully integrated into the console and will appear in the auto-complete when pressing tab.
 
 ## Using Clothing Items
